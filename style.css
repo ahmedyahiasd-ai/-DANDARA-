@@ -1024,20 +1024,45 @@
     }
 
     .social {
-      width: 34px;
-      height: 34px;
+      width: 44px;
+      height: 44px;
       border: 1px solid rgba(255,255,255,.08);
       border-radius: 50%;
       display: grid;
       place-items: center;
-      font-size: 11px;
       color: #aab5b0;
       transition: var(--transition);
     }
 
-    .social:hover {
+    .social svg {
+      width: 22px;
+      height: 22px;
+      display: block;
+    }
+
+    /* Email icon: brand green envelope, no image file (inline SVG) */
+    .social--email {
       color: var(--green-light);
-      border-color: var(--green-light);
+      border-color: rgba(126, 217, 87, .4);
+    }
+
+    .social--email:hover {
+      background: var(--green);
+      border-color: var(--green);
+      color: var(--white);
+      transform: translateY(-3px);
+    }
+
+    /* WhatsApp icon: WhatsApp green, no image file (inline SVG) */
+    .social--whatsapp {
+      color: #25D366;
+      border-color: rgba(37, 211, 102, .45);
+    }
+
+    .social--whatsapp:hover {
+      background: #25D366;
+      border-color: #25D366;
+      color: var(--black);
       transform: translateY(-3px);
     }
 
