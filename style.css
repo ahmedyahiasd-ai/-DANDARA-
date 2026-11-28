@@ -294,6 +294,12 @@
       cursor: pointer;
     }
 
+    .btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
     .btn-primary {
       background: var(--green-light);
       color: var(--black);
