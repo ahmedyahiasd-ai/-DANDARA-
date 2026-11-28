@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+
+  <meta name="google-site-verification" content="ANwgYh4DSNMwj-yYJSh_kTmqQoFfr6UaluSE_pOtqik" />
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title id="pageTitle">
+    DANDARA (دندرة) | Web Design & Digital Design in Sudan
+  </title>
+
+  <meta
+    id="pageDesc"
+    name="description"
+    content="DANDARA (دندرة) is an independent design practice in Sudan offering web design, UI/UX, web development, brand identity and digital design."
+  />
+
+  <meta
+    name="keywords"
+    content="دندرة, DANDARA, دندرة لتصميم المواقع, تصميم مواقع, تصميم مواقع السودان, تصميم ويب, تطوير مواقع, UI UX, تصميم واجهات, هوية بصرية, تصميم رقمي, web design Sudan, Dandara Web Design"
+  />
+
+  <meta name="author" content="DANDARA" />
+  <meta name="robots" content="index, follow" />
+
+  <link
+    rel="canonical"
+    href="https://dandara-web-design.vercel.app/"
+  />
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:type" content="website" />
+
+  <meta
+    property="og:url"
+    content="https://dandara-web-design.vercel.app/"
+  />
+
+  <meta
+    property="og:title"
+    content="DANDARA (دندرة) | Web Design & Digital Design in Sudan"
+  />
+
+  <meta
+    property="og:description"
+    content="DANDARA (دندرة) is an independent design practice in Sudan offering web design, UI/UX, web development, brand identity and digital design."
+  />
+
+  <meta
+    property="og:image"
+    content="https://dandara-web-design.vercel.app/logo.png"
+  />
+
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- TWITTER -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <meta
+    name="twitter:title"
+    content="DANDARA (دندرة) | Web Design & Digital Design in Sudan"
+  />
+
+  <meta
+    name="twitter:description"
+    content="DANDARA (دندرة) is an independent design practice in Sudan offering web design, UI/UX, web development, brand identity and digital design."
+  />
+
+  <meta
+    name="twitter:image"
+    content="https://dandara-web-design.vercel.app/logo.png"
+  />
+
+  <!-- STRUCTURED DATA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "DANDARA",
+    "alternateName": "دندرة",
+    "url": "https://dandara-web-design.vercel.app/",
+    "logo": "https://dandara-web-design.vercel.app/logo.png",
+    "description": "DANDARA (دندرة) is an independent design practice in Sudan offering web design, UI/UX, web development, brand identity and digital design.",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Sudan"
+    },
+    "serviceType": [
+      "Web Design",
+      "UI/UX Design",
+      "Web Development",
+      "Brand Identity",
+      "Digital Design"
+    ]
+  }
+  </script>
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Styles are in a separate file, not inline in this HTML -->
+  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#07100D" />
+
+</head>
+
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- HEADER -->
+  <header id="header">
+
+    <div class="container navbar">
+
+      <a href="index.html" class="logo">
+
+        <img
+          id="logoImg"
+          src="logo.png"
+          alt="DANDARA (دندرة) Web Design and Digital Design Logo"
+          class="logo-img"
+          width="48" height="48" fetchpriority="high"
+        />
+
+        <div class="logo-text">
+
+          <strong>DANDARA</strong>
+
+          <span>
+            DESIGN • DIGITAL • WEB
+          </span>
+
+        </div>
+
+      </a>
+
+
+      <nav aria-label="Main navigation">
+
+        <ul class="nav-links" id="navLinks">
+
+          <li>
+            <a class="active" href="index.html" aria-current="page" data-key="nav_home">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="services.html" data-key="nav_services">
+              Services
+            </a>
+          </li>
+
+          <li>
+            <a href="work.html" data-key="nav_work">
+              Our Work
+            </a>
+          </li>
+          <li>
+            <a href="live-work.html" data-key="nav_live">
+              Live Work
+            </a>
+          </li>
+
+          <li>
+            <a href="about.html" data-key="nav_about">
+              About
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="contact.html"
+              class="nav-cta"
+              data-key="nav_contact"
+            >
+              Let's Talk
+            </a>
+          </li>
+
+          <li>
+
+            <button
+              class="lang-btn"
+              id="langToggle"
+              type="button"
+              aria-label="Switch language"
+            >
+              🌐
+              <span id="langText">
+                العربية
+              </span>
+            </button>
+
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+        type="button"
+      >
+        ☰
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+  <main id="main">
+
+    <section class="hero" id="home">
+
+      <div class="container hero-grid">
+
+        <div class="hero-content reveal">
+
+          <div
+            class="eyebrow"
+            data-key="hero_eyebrow"
+          >
+            Independent Designer
+          </div>
+
+
+          <h1 data-key="hero_title">
+
+            Ideas into
+            <span>Digital</span>
+            Experiences.
+
+          </h1>
+
+
+          <p
+            class="hero-description"
+            data-key="hero_desc"
+          >
+            I create thoughtful digital and visual experiences
+            across web design, UI/UX, branding and digital design
+            — helping businesses communicate clearly, look better
+            and build a stronger online presence.
+          </p>
+
+
+          <div class="hero-buttons">
+
+            <a
+              href="work.html"
+              class="btn btn-primary"
+              data-key="hero_btn_work"
+            >
+              Explore My Work →
+            </a>
+
+            <a
+              href="contact.html"
+              class="btn btn-outline"
+              data-key="hero_btn_start"
+            >
+              Start a Project
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <div class="hero-visual reveal">
+
+          <div class="browser">
+
+            <div class="browser-bar">
+
+              <span class="browser-dot"></span>
+              <span class="browser-dot"></span>
+              <span class="browser-dot"></span>
+
+            </div>
+
+
+            <div class="browser-content">
+
+              <div class="mini-logo">
+
+                <img
+                  id="miniLogoImg"
+                  src="logo.png"
+                  alt="DANDARA (دندرة) Logo"
+                />
+
+              </div>
+
+
+              <h3 data-key="browser_title">
+
+                Design for a Better
+                <span>Digital Tomorrow.</span>
+
+              </h3>
+
+
+              <p data-key="browser_desc">
+
+                Clear ideas. Thoughtful design.
+                Digital experiences built with purpose.
+
+              </p>
+
+
+              <span
+                class="fake-button"
+                data-key="browser_btn"
+              >
+                Let's Build Something
+              </span>
+
+            </div>
+
+          </div>
+
+
+          <div class="floating-card">
+
+            <div class="number">
+              100%
+            </div>
+
+            <p data-key="float_card_text">
+              Focused on clarity, design, performance and details.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    
+    <!-- LIVE WORK PREVIEW -->
+    <section id="live-preview">
+      <div class="container">
+        <div class="live-card reveal">
+          <div class="live-card-image">
+            <img
+              src="dandara-travels.jpg"
+              alt="Dandara Travels website and travel platform"
+              loading="lazy" decoding="async"
+            />
+          </div>
+          <div class="live-card-info">
+            <div class="eyebrow" data-key="live_box_eyebrow">Live Work</div>
+            <h2 data-key="live_box_title">See it live, <span>not as a mockup.</span></h2>
+            <p data-key="live_box_desc">Dandara Travels is online right now — a travel and transport platform. Open the real site and explore it.</p>
+            <p>
+              <span class="live-badge" data-key="live_badge">● Live</span>
+              <strong data-key="p1_title">Dandara Travels</strong>
+            </p>
+            <div class="hero-buttons">
+              <a href="live-work.html" class="btn btn-primary" data-key="live_box_btn_page">View Live Work →</a>
+              <a href="https://dandara-travels.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-key="visit_project">Visit Live Site ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section>
+
+      <div class="container">
+
+        <div class="cta reveal">
+
+          <h2 data-key="cta_title">
+            Have an idea?
+            <span>Let's design it.</span>
+          </h2>
+
+
+          <p data-key="cta_desc">
+            Tell me what you're imagining and let's turn it into
+            something clear, useful and memorable.
+          </p>
+
+
+          <a
+            href="contact.html"
+            class="btn btn-primary"
+            data-key="cta_btn"
+          >
+            Start a Project →
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="container footer-content">
+
+      <div class="copyright">
+
+        ©
+        <span id="year"></span>
+
+        <span data-key="footer_rights">
+          DANDARA. All rights reserved.
+        </span>
+
+      </div>
+
+
+      <div class="socials">
+        <!-- Only real contact links are kept here. Add Instagram / LinkedIn / X
+             only when you have their real URLs - never link to "#". -->
+        <a href="mailto:ahmed.yahia.sd@gmail.com" class="social" aria-label="Email DANDARA">@</a>
+        <a href="https://wa.me/249965517312" target="_blank" rel="noopener noreferrer" class="social" aria-label="WhatsApp DANDARA">WA</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+    <noscript>
+    <p style="text-align:center;padding:20px;">This site works best with JavaScript enabled (language switching and the mobile menu need it).</p>
+  </noscript>
+
+<!-- Scripts are in a separate file, not inline in this HTML -->
+  <script src="main.js" defer></script>
+</body>
+  </html>
